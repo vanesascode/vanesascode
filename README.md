@@ -1,10 +1,13 @@
  
 ### Hi, I'm Vanesa Juarez Paris and I'm: 
-## `Full Stack Developer & UI/UX Designer`
-### Full stack developer who understands the business before writing a line of code. Extensive experience across the full software development lifecycle and in building enterprise applications. Skilled in agile methodologies and AI-accelerated development workflows (Claude Code, parallel agents), combining technical rigor, speed of execution and a strong focus on user experience.
+## `Full Stack Developer & Product-Minded Engineer`
+#### Full Stack Developer with a strong understanding of the business and a product-minded approach before writing the first line of code. Experienced across the full software development lifecycle for enterprise applications and process automation, combining solid architecture, strong attention to user experience, and agile delivery. 
+I use AI-assisted development workflows and spec-driven development (Claude Code, parallel agents) to keep execution fast without compromising technical rigor.
+
+
   <img width="1433" height="896" alt="Image" src="https://github.com/user-attachments/assets/63c30d56-e05a-4a07-b41d-6c1140f2774c" />
   
-
+#
 <div align="left">
   <!-- Diseño & Frontend -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="45" alt="figma logo" />
