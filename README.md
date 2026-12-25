@@ -5,7 +5,7 @@
 I use AI-assisted development workflows and spec-driven development (Claude Code, parallel agents) to keep execution fast without compromising technical rigor.
 
 
-  <img width="1433" height="896" alt="Image" src="https://github.com/user-attachments/assets/63c30d56-e05a-4a07-b41d-6c1140f2774c" />
+  <img src="assets/banner.svg" width="100%" alt="Vanesa Juarez Paris, Full Stack Developer and Product-Minded Engineer. End to end, from idea to production: product, UX/UI, agile, architecture, frontend, backend, data, AI, testing, CI/CD, cloud and monitoring." />
   
 #
 <div align="left">
