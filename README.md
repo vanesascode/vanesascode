@@ -1,11 +1,11 @@
- 
-### Hi, I'm Vanesa Juarez Paris and I'm: 
-## `Full Stack Developer & Product-Minded Engineer`
-#### Full Stack Developer with a strong understanding of the business and a product-minded approach before writing the first line of code. Experienced across the full software development lifecycle for enterprise applications and process automation, combining solid architecture, strong attention to user experience, and agile delivery. 
-I use AI-assisted development workflows and spec-driven development (Claude Code, parallel agents) to keep execution fast without compromising technical rigor.
+
 
 
   <img src="assets/banner.svg" width="100%" alt="Vanesa Juarez Paris, Full Stack Developer and Product-Minded Engineer. End to end, from idea to production: product, UX/UI, agile, architecture, frontend, backend, data, AI, testing, CI/CD, cloud and monitoring." />
+  
+Full Stack Developer with a strong understanding of the business and a product-minded approach before writing the first line of code. Experienced across the full software development lifecycle for enterprise applications and process automation, combining solid architecture, strong attention to user experience, and agile delivery. 
+
+I use AI-assisted development workflows and spec-driven development to keep execution fast without compromising technical rigor.
   
 #
 <div align="left">
